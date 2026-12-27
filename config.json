@@ -1,0 +1,81 @@
+{
+  "data": {
+    "root": "data",
+    "discovery_time_series": "data/data_anes/ts",
+    "discovery_esc": "data/data_anes/esc",
+    "discovery_timing_csv": "data/data_anes/LOR_ROR_Timing.csv",
+    "discovery_parcellations": {
+      "primary_156": "GSR_bp",
+      "second_238": "GSR_bp_4S256Parcels"
+    },
+    "external_dir": "data/data_ext_jang2024",
+    "external_mat": "data/data_ext_jang2024/Dataset-2__GSR_verified.mat",
+    "external_supp_xlsb": "data/data_ext_jang2024/41467_2024_53299_MOESM4_ESM.xlsb",
+    "external_esc_cache": "data/data_ext_jang2024/Dataset2_ESC_beh.npz"
+  },
+  "windows": {
+    "length_TR": 60,
+    "step_TR": 20,
+    "gap_windows": 3,
+    "gap_TR": 60,
+    "pca_components": 60,
+    "ridge_alpha": 100.0,
+    "folds": 5,
+    "fold_seed": 0,
+    "circular_shifts_windows": [
+      0,
+      20,
+      40,
+      60,
+      120
+    ]
+  },
+  "simulation": {
+    "seed": 20261216,
+    "T": 200,
+    "D": [
+      20,
+      60,
+      120,
+      200,
+      400
+    ],
+    "repeats_P1": 12,
+    "repeats_P2_P6": 10,
+    "coupling_grid": [
+      0.0,
+      0.15,
+      0.3,
+      0.6,
+      1.0
+    ],
+    "snr_grid": [
+      0.3,
+      0.7,
+      1.0,
+      1.5,
+      2.5
+    ],
+    "phasic_frac": 0.3
+  },
+  "statistics": {
+    "permutation_draws_discovery": 5000,
+    "permutation_draws_leakage": 10000,
+    "bootstrap_ci_level": 0.95,
+    "subject_seed": 0,
+    "signflip_draws_external": 5000
+  },
+  "incremental_controls": {
+    "time_spline_knots": 8,
+    "pk_history_lags": 4,
+    "pk_history_block_TR": 60,
+    "pk_strict30_lags": 8,
+    "pk_strict30_block_TR": 30,
+    "permutation_draws": 10000,
+    "bootstrap_draws": 3000
+  },
+  "outputs": {
+    "results_dir": "results",
+    "docs_dir": "docs"
+  }
+}
